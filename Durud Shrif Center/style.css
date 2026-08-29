@@ -1,0 +1,1057 @@
+```css id="j9v2kq"
+/* ================================
+   Durood Shareef Center
+   Forest Green + Golden Theme
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Noto Sans Gujarati', sans-serif;
+    background: #f7f3e8;
+    color: #173c2c;
+    line-height: 1.8;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+    width:auto%;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #063b2b;
+    border-bottom: 1px solid #c9a646;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #d8b65a;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #fff8df;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d8b65a;
+}
+
+
+/* ================================
+   HERO
+================================ */
+
+.hero {
+    min-height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #14563f 0%,
+            #063b2b 45%,
+            #02261b 100%
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Decorative circles */
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border: 1px solid rgba(216,182,90,0.25);
+
+    border-radius: 50%;
+}
+
+.hero::before {
+    top: -140px;
+    left: -140px;
+}
+
+.hero::after {
+    bottom: -140px;
+    right: -140px;
+}
+
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+
+.arabic {
+    color: #e2c56b;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+
+.gold-line {
+    width: 90px;
+    height: 2px;
+    background: #d8b65a;
+    margin: 15px auto 30px;
+}
+
+
+.hero h1 {
+    color: #f0d57b;
+    font-size: clamp(38px, 6vw, 70px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+
+.hero h2 {
+    color: #fff8df;
+    font-size: clamp(21px, 3vw, 32px);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+.hero p {
+    color: #d9e6dd;
+    max-width: 700px;
+    margin: auto;
+    font-size: 17px;
+}
+
+
+/* ================================
+   COUNTER
+================================ */
+
+.counter-box {
+    width: min(520px, 90%);
+    margin: 40px auto 30px;
+
+    padding: 30px;
+
+    background: rgba(255,255,255,0.06);
+
+    border: 1px solid rgba(216,182,90,0.5);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.25);
+}
+
+
+.counter-box span {
+    display: block;
+    color: #e5d9b2;
+    font-size: 16px;
+}
+
+
+.counter-box strong {
+    display: block;
+
+    color: #e2c56b;
+
+    font-size: clamp(45px, 8vw, 75px);
+
+    line-height: 1.3;
+
+    margin: 5px 0;
+}
+
+
+.counter-box small {
+    color: #d9e6dd;
+}
+
+
+/* ================================
+   BUTTON
+================================ */
+
+.gold-button {
+    display: inline-block;
+
+    padding: 13px 30px;
+
+    background: #d8b65a;
+    color: #063b2b;
+
+    text-decoration: none;
+
+    font-weight: 800;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+
+.gold-button:hover {
+    transform: translateY(-3px);
+    background: #f0d57b;
+}
+
+
+/* ================================
+   SUBMIT SECTION
+================================ */
+
+.submit-section {
+    padding: 90px 20px;
+
+    background: #f7f3e8;
+}
+
+
+.section-title {
+    text-align: center;
+    max-width: 700px;
+
+    margin: 0 auto 45px;
+}
+
+
+.section-title span {
+    color: #a17b24;
+    font-weight: 700;
+}
+
+
+.section-title h2 {
+    color: #063b2b;
+
+    font-size: clamp(30px, 5vw, 45px);
+
+    margin: 8px 0;
+}
+
+
+.section-title p {
+    color: #52665b;
+}
+
+
+/* ================================
+   FORM CARD
+================================ */
+
+.form-card {
+    max-width: 550px;
+
+    margin: auto;
+
+    padding: 35px;
+
+    background: #fffdf6;
+
+    border: 1px solid #d8b65a;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 45px rgba(6,59,43,0.12);
+}
+
+
+.form-card label {
+    display: block;
+
+    color: #063b2b;
+
+    font-weight: 700;
+
+    margin: 18px 0 7px;
+}
+
+
+.form-card label small {
+    color: #8b8b7a;
+    font-weight: 400;
+}
+
+
+.form-card input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid #c9c3ae;
+
+    border-radius: 10px;
+
+    background: #faf8ef;
+
+    color: #173c2c;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+.form-card input:focus {
+    border-color: #c9a646;
+
+    box-shadow:
+        0 0 0 3px rgba(201,166,70,0.15);
+}
+
+
+.form-card button {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #063b2b;
+
+    color: #e8ca6e;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.form-card button:hover {
+    background: #0b513b;
+
+    transform: translateY(-2px);
+}
+
+
+#message {
+    text-align: center;
+
+    margin-top: 15px;
+
+    font-weight: 600;
+}
+
+
+/* ================================
+   ABOUT
+================================ */
+
+.about-section {
+    padding: 90px 20px;
+
+    background: #063b2b;
+
+    color: white;
+}
+
+
+.about-section .section-title h2 {
+    color: #e2c56b;
+}
+
+
+.about-section .section-title p {
+    color: #c8d8cf;
+}
+
+
+.about-card {
+    max-width: 800px;
+
+    margin: auto;
+
+    text-align: center;
+
+    padding: 35px;
+
+    border: 1px solid rgba(216,182,90,0.45);
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.04);
+}
+
+
+.about-card p {
+    color: #d8e3dc;
+
+    margin-bottom: 18px;
+
+    font-size: 16px;
+}
+
+
+.dua {
+    color: #e2c56b;
+
+    font-size: 65px;
+
+    margin: 15px 0;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    text-align: center;
+
+    padding: 45px 20px;
+
+    background: #02261b;
+
+    color: #d8e3dc;
+}
+
+
+.footer-logo {
+    color: #e2c56b;
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+
+footer p {
+    margin-bottom: 15px;
+}
+
+
+.footer-line {
+    width: 70px;
+
+    height: 1px;
+
+    background: #c9a646;
+
+    margin: 20px auto;
+}
+
+
+footer small {
+    color: #9fb1a7;
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 15px 5%;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 85vh;
+
+        padding: 60px 18px;
+    }
+
+    .arabic {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .counter-box {
+        padding: 23px;
+    }
+
+    .form-card {
+        padding: 25px 20px;
+    }
+
+    .about-card {
+        padding: 25px 20px;
+    }
+}
+
+/* =====================================
+   PREMIUM ORGANIZED SCROLL SECTIONS
+===================================== */
+
+.hero {
+    position: sticky;
+    top: 0;
+    min-height: 100vh;
+    z-index: 1;
+}
+
+/* Next pages */
+
+.submit-section,
+.about-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 20px;
+    z-index: 2;
+
+    border-radius: 32px 32px 0 0;
+
+    box-shadow:
+        0 -15px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Submit page */
+
+.submit-section {
+    background: #f7f3e8;
+}
+
+/* About page */
+
+.about-section {
+    z-index: 3;
+    background: #063b2b;
+}
+
+/* Footer */
+
+footer {
+    position: relative;
+    z-index: 4;
+}
+
+/* Better section content positioning */
+
+.submit-section,
+.about-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Keep headings nicely centered */
+
+.section-title {
+    width: min(700px, 100%);
+}
+
+/* Smooth premium border */
+
+.submit-section::before,
+.about-section::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    width: 70px;
+    height: 3px;
+
+    transform: translateX(-50%);
+
+    background: #d8b65a;
+
+    border-radius: 10px;
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .submit-section,
+    .about-section {
+        min-height: 100vh;
+        padding: 80px 18px;
+
+        border-radius: 25px 25px 0 0;
+    }
+
+}
+/* =========================================
+   LUXURY ISLAMIC EXPERIENCE
+========================================= */
+
+/* ---------- HERO LUXURY GLOW ---------- */
+
+.hero {
+    isolation: isolate;
+}
+
+.hero::before {
+    animation: luxuryOrbit 14s linear infinite;
+}
+
+.hero::after {
+    animation: luxuryOrbitReverse 18s linear infinite;
+}
+
+@keyframes luxuryOrbit {
+    from {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.08);
+    }
+
+    to {
+        transform: rotate(360deg) scale(1);
+    }
+}
+
+@keyframes luxuryOrbitReverse {
+    from {
+        transform: rotate(360deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.08);
+    }
+
+    to {
+        transform: rotate(0deg) scale(1);
+    }
+}
+
+
+/* ---------- GOLD LINE ---------- */
+
+.gold-line {
+    position: relative;
+    box-shadow:
+        0 0 8px rgba(216, 182, 90, 0.25);
+}
+
+.gold-line::after {
+    content: "";
+
+    position: absolute;
+
+    top: -3px;
+    left: -80px;
+
+    width: 55px;
+    height: 8px;
+
+    transform: rotate(0deg);
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.9),
+        transparent
+    );
+
+    filter: blur(2px);
+
+    animation: luxuryLine 4s ease-in-out infinite;
+}
+
+@keyframes luxuryLine {
+
+    0% {
+        left: -80px;
+    }
+
+    45%,
+    100% {
+        left: calc(100% + 80px);
+    }
+}
+
+
+/* ---------- ARABIC ---------- */
+
+.arabic {
+    text-shadow:
+        0 0 10px rgba(226, 197, 107, 0.15);
+
+    animation: arabicLuxury 5s ease-in-out infinite;
+}
+
+@keyframes arabicLuxury {
+
+    0%,
+    100% {
+        transform: scale(1);
+        text-shadow:
+            0 0 10px rgba(226,197,107,0.12);
+    }
+
+    50% {
+        transform: scale(1.025);
+        text-shadow:
+            0 0 25px rgba(226,197,107,0.35);
+    }
+}
+
+
+/* ---------- HERO TITLE ---------- */
+
+.hero h1 {
+    background: linear-gradient(
+        90deg,
+        #d8b65a,
+        #fff1a8,
+        #d8b65a
+    );
+
+    background-size: 200% auto;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    animation: titleGold 5s linear infinite;
+}
+
+@keyframes titleGold {
+
+    0% {
+        background-position: 0% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+
+/* ---------- COUNTER ---------- */
+
+.counter-box {
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease;
+}
+
+.counter-box::before {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -20%;
+
+    width: 140%;
+    height: 200%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(216,182,90,0.10),
+            transparent 60%
+        );
+
+    animation: counterAura 6s ease-in-out infinite;
+}
+
+@keyframes counterAura {
+
+    0%,
+    100% {
+        transform: translateX(-8%);
+    }
+
+    50% {
+        transform: translateX(8%);
+    }
+}
+
+.counter-box:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,0.32),
+        0 0 30px rgba(216,182,90,0.12);
+}
+
+.counter-box strong {
+    position: relative;
+    z-index: 2;
+
+    text-shadow:
+        0 0 18px rgba(226,197,107,0.20);
+}
+
+
+/* ---------- GOLD BUTTON ---------- */
+
+.gold-button {
+    position: relative;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,0.18);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.22),
+        0 0 0 rgba(216,182,90,0);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.gold-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.55),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    animation: buttonLuxury 4.5s ease-in-out infinite;
+}
+
+@keyframes buttonLuxury {
+
+    0%,
+    55% {
+        left: -120%;
+    }
+
+    75%,
+    100% {
+        left: 140%;
+    }
+}
+
+.gold-button:hover {
+    transform: translateY(-5px) scale(1.02);
+
+    box-shadow:
+        0 18px 45px rgba(0,0,0,0.28),
+        0 0 25px rgba(216,182,90,0.18);
+}
+
+
+/* ---------- FORM CARD ---------- */
+
+.form-card {
+    position: relative;
+
+    transition:
+        transform 0.5s cubic-bezier(0.22,1,0.36,1),
+        box-shadow 0.5s ease;
+}
+
+.form-card::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 20px;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(216,182,90,0.10),
+            transparent 35%,
+            transparent 65%,
+            rgba(6,59,43,0.04)
+        );
+}
+
+.form-card:hover {
+    transform: translateY(-9px);
+
+    box-shadow:
+        0 30px 70px rgba(6,59,43,0.18),
+        0 0 0 1px rgba(216,182,90,0.12);
+}
+
+
+/* ---------- INPUT FOCUS ---------- */
+
+.form-card input {
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.form-card input:focus {
+    transform: translateY(-2px);
+
+    border-color: #d8b65a;
+
+    box-shadow:
+        0 0 0 4px rgba(216,182,90,0.10),
+        0 8px 25px rgba(6,59,43,0.08);
+}
+
+
+/* ---------- ABOUT ﷺ ---------- */
+
+.dua {
+    text-shadow:
+        0 0 20px rgba(226,197,107,0.20);
+
+    animation: duaLuxury 4s ease-in-out infinite;
+}
+
+@keyframes duaLuxury {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-8px) scale(1.04);
+        text-shadow:
+            0 0 35px rgba(226,197,107,0.38);
+    }
+}
+
+
+/* ---------- GOLD TOP EDGE ---------- */
+
+.submit-section::before,
+.about-section::before {
+    transition:
+        width 0.6s ease,
+        box-shadow 0.6s ease;
+}
+
+.submit-section:hover::before,
+.about-section:hover::before {
+    width: 110px;
+
+    box-shadow:
+        0 0 18px rgba(216,182,90,0.35);
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 700px) {
+
+    .hero h1 {
+        background-size: 180% auto;
+    }
+
+    .counter-box:hover,
+    .form-card:hover,
+    .gold-button:hover {
+        transform: none;
+    }
+}
+
+
+/* ---------- REDUCE MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

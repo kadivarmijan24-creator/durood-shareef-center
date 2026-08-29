@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="gu">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>દુરુદ શરીફ સેન્ટર</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            🕌 દુરુદ શરીફ સેન્ટર
+        </div>
+
+        <nav>
+            <a href="#home">હોમ</a>
+            <a href="#submit">દુરુદ નોંધાવો</a>
+            <a href="#about">અમારા વિશે</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <div class="arabic">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+            </div>
+
+            <div class="gold-line"></div>
+
+            <h1>
+                દુરુદ શરીફ સેન્ટર
+            </h1>
+
+            <h2>
+                આવો, દુરુદ શરીફના નૂરથી જોડાઈએ
+            </h2>
+
+            <p>
+                આપ દ્વારા પઢવામાં આવેલ દુરુદ શરીફની સંખ્યા
+                અહીં નોંધાવો અને આ નેક અમલમાં ભાગીદાર બનો.
+            </p>
+
+
+            <!-- Total Counter -->
+            <div class="counter-box">
+
+                <span>આજ સુધી પઢવામાં આવેલ દુરુદ</span>
+
+                <strong id="totalCount">0</strong>
+
+                <small>
+                    
+                </small>
+
+            </div>
+
+
+            <a href="#submit" class="gold-button">
+                દુરુદ નોંધાવો
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Submit Section -->
+    <section id="submit" class="submit-section">
+
+        <div class="section-title">
+
+            <span>✦ નેક અમલમાં તમારો હિસ્સો ✦</span>
+
+            <h2>તમારો દુરુદ નોંધાવો</h2>
+
+            <p>
+                તમે આજે જેટલા દુરુદ શરીફ પઢ્યા હોય
+                તેની સંખ્યા અહીં નોંધાવો.
+            </p>
+
+        </div>
+
+
+        <div class="form-card">
+
+            <label for="name">
+                તમારું નામ
+                
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="તમારું નામ લખો"
+            >
+
+
+            <label for="count">
+                દુરુદની સંખ્યા
+            </label>
+
+            <input
+                type="number"
+                id="count"
+                placeholder="ઉદાહરણ: 100"
+                min="1"
+            >
+
+
+            <button onclick="submitDurood()">
+                દુરુદ નોંધાવો 🕌
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="about-section">
+
+        <div class="section-title">
+
+            <span>✦ અમારી નાની કોશિશ ✦</span>
+
+            <h2>દુરુદ શરીફ સેન્ટર વિશે</h2>
+
+        </div>
+
+
+        <div class="about-card">
+
+            <p>
+                દુરુદ શરીફ સેન્ટરનો હેતુ વધુમાં વધુ લોકોને
+                દુરુદ શરીફ પઢવા માટે પ્રોત્સાહિત કરવાનો છે.
+            </p>
+
+            <p>
+                દરેક વ્યક્તિ પોતાના પઢેલા દુરુદની સંખ્યા
+                અહીં નોંધાવી શકે છે અને સામૂહિક રીતે
+                આ નેક અમલનો ભાગ બની શકે છે.
+            </p>
+
+            <div class="dua">
+                ﷺ
+            </div>
+
+            <p>
+                અલ્લાહ તઆલા આપણા તમામ દુરુદ શરીફ કબૂલ
+                ફરમાવે. આમીન 🤲
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            🕌 દુરુદ શરીફ સેન્ટર
+        </div>
+
+        <p>
+            દુરુદ પઢો • શેર કરો • નેકીમાં ભાગીદાર બનો
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 દુરુદ શરીફ સેન્ટર 
+            Create by:Mofid Kadivar
+        </small>
+
+    </footer>
+
+
+    
+<script src="script.js"></script>
+
+</body>
+</html>
+
+

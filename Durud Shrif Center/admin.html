@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="gu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | દુરુદ શરીફ સેન્ટર</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Noto Sans Gujarati', sans-serif;
+            background: #02261b;
+        }
+
+        .login-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background:
+                radial-gradient(
+                    circle at center,
+                    #14563f 0%,
+                    #063b2b 45%,
+                    #02261b 100%
+                );
+        }
+
+        .login-card {
+            width: min(420px, 100%);
+            padding: 40px 30px;
+            background: #fffdf6;
+            border: 1px solid #d8b65a;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 25px 70px rgba(0,0,0,0.3);
+        }
+
+        .login-icon {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .login-card h1 {
+            color: #063b2b;
+            margin-bottom: 5px;
+        }
+
+        .login-card p {
+            color: #68766e;
+            margin-bottom: 30px;
+        }
+
+        .login-card input {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+            border: 1px solid #c9c3ae;
+            border-radius: 10px;
+            background: #faf8ef;
+            font-family: inherit;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .login-card input:focus {
+            border-color: #c9a646;
+            box-shadow: 0 0 0 3px rgba(201,166,70,0.15);
+        }
+
+        .login-card button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background: #063b2b;
+            color: #e8ca6e;
+            font-family: inherit;
+            font-size: 17px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        .login-card button:hover {
+            background: #0b513b;
+        }
+
+        #loginMessage {
+            margin-top: 15px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-page">
+
+        <div class="login-card">
+
+            <div class="login-icon">🕌</div>
+
+            <h1>Admin Panel</h1>
+
+            <p>દુરુદ શરીફ સેન્ટર</p>
+
+            <input
+                type="email"
+                id="adminEmail"
+                placeholder="Admin Email"
+            >
+
+            <input
+                type="password"
+                id="adminPassword"
+                placeholder="Password"
+            >
+
+            <button onclick="adminLogin()">
+                Login 🔐
+            </button>
+
+            <div id="loginMessage"></div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>
